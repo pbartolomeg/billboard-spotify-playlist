@@ -1,0 +1,14 @@
+# Python environment
+.venv/
+__pycache__/
+
+# Environment variables
+.env
+.env.*
+
+# Spotipy cache (authentication tokens)
+.cache/
+
+# OS files
+.DS_Store
+Thumbs.db
